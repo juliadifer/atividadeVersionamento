@@ -1,0 +1,7 @@
+Liste pelo menos 5 aprendizados sobre Git obtidos durante a atividade.
+Exemplo:
+1. Como inicializar um repositório.
+2. Como adicionar arquivos ao Stage.
+3. Os comandos essenciais.
+4. Que pasta é a mesma coisa que diretório.
+5. Algumas coisas sobre extensões.
